@@ -2,12 +2,6 @@
 
 简体中文 | [English](README.md)
 
-直升机客运由同级独立项目 [Transport Fever 3 Helicopters](../TransportFever3Helicopters/README.md)维护。自本地桥接1.37.4起，MCP无需该项目或运行库即可独立构建和运行；直升机管理接口仅在对应独立模组已启用时可用，不主动加载它。
-
-组件版本、运行库依赖和发布条目见[当前项目信息](docs/reference/PROJECT-INFO.md)。游戏内桥接与Node.js服务分别编号；本地发布配置不代表对应版本已经上传。
-
-自本地桥接1.37.3起，不再提供12/24车道道路、6车道单向道路、8车道高速及专用标线。通用道路编辑、限速、模型导入替换、配色、动画和存档恢复接口保留。使用这些自定义道路的旧存档须先在旧版中换成原生道路，再升级；本次不自动修改存档。
-
 CityWeaver 是《都市：天际线 II》的代码模组与本地 MCP 桥接项目，可查询、规划并建设实时城市。游戏模组在游戏内运行；独立的 Node.js STDIO MCP 服务负责连接 Agent。模组本身不调用大模型 API。
 
 可选的 [cities-skylines2 技能](skills/cities-skylines2/SKILL.md)可供支持兼容技能的 Agent 客户端进行工具路由并遵守操作约束；英文 Agent 可先读[英文规划与施工指南](skills/cities-skylines2/references/planning-construction.en.md)。请按所用客户端的说明安装和调用（`$cities-skylines2` 只是一种调用示例）；技能不能代替模组或 MCP 服务。完整工作流见[文档目录](docs/README.md)和 [MCP 指南](mcp/README.md)。可用工具清单以已连接服务运行时的 `tools/list` 为准，而不是 README 中的固定列表。
