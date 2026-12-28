@@ -88,7 +88,7 @@ namespace CityWeaver
             if(op.Kind=="object"||op.Kind=="stamp"){
                 m_Points.Clear();m_Points.Add(new ControlPoint{m_Position=op.Position,m_HitPosition=op.Position,m_Rotation=op.Rotation,m_OriginalEntity=op.Parent,m_Elevation=op.Elevation,m_ElementIndex=new int2(-1)});
                 var config=World.GetExistingSystemManaged<Game.City.CityConfigurationSystem>();
-                CreateDefinitions(op.TransformPrefab?Entity.Null:op.Prefab,op.TransformPrefab?op.Prefab:Entity.Null,Entity.Null,Entity.Null,Entity.Null,Entity.Null,config?.defaultTheme??Entity.Null,m_Points,default(NativeReference<AttachmentData>),true,config?.leftHandTraffic??false,false,op.Kind=="stamp",100,0,.5f,0,0,RandomSeed.Next(),Snap.All,Game.Tools.AgeMask.Sapling,false,default,default);
+                CreateDefinitions(op.TransformPrefab?Entity.Null:op.Prefab,op.TransformPrefab?op.Prefab:Entity.Null,Entity.Null,Entity.Null,Entity.Null,Entity.Null,config?.defaultTheme??Entity.Null,m_Points,default(NativeReference<AttachmentData>),true,config?.leftHandTraffic??false,false,op.Kind=="stamp",100,0,.5f,0,0,RandomSeed.Next(),Snap.All,Game.Tools.AgeMask.Sapling,false,0f,false,default,default);
                 return;
             }
             if(op.Kind=="area"){

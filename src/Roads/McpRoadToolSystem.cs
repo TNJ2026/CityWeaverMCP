@@ -907,7 +907,7 @@ namespace CityWeaver
                 // preserves sub-network topology, elevations, upgrades and left-hand traffic.
                 CreateDefinitions(op.Prefab, Entity.Null, Entity.Null, Entity.Null, Entity.Null, Entity.Null, config.defaultTheme,
                     m_StampControlPoints, default(NativeReference<AttachmentData>), false, config.leftHandTraffic, false, true,
-                    100, 0, .5f, 0, 0, RandomSeed.Next(), Snap.All, Game.Tools.AgeMask.Sapling, false, default, default);
+                    100, 0, .5f, 0, 0, RandomSeed.Next(), Snap.All, Game.Tools.AgeMask.Sapling, false, 0f, false, default, default);
                 return;
             }
             if (IsElevation)
